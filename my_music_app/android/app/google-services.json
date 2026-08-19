@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "249625461761",
+    "project_id": "my-music-app-3d282",
+    "storage_bucket": "my-music-app-3d282.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249625461761:android:b478739f599b3b8b752c00",
+        "android_client_info": {
+          "package_name": "com.example.my_music_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "249625461761-affiu44g6adft4rl5dobjr99vub161tb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_music_app",
+            "certificate_hash": "61144a0bad5c4c5dd4fb8c395171bec9d9eb8eda"
+          }
+        },
+        {
+          "client_id": "249625461761-o27bd4ga8e403b4ud0hn8v9ilcnfjhsb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPoOYRVYzS0i8V_Q-HCdhA62dU9G8aFF4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "249625461761-o27bd4ga8e403b4ud0hn8v9ilcnfjhsb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
